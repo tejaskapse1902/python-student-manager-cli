@@ -1,0 +1,14 @@
+[
+    {
+        "id": "001",
+        "name": "Tejas Kapse",
+        "course": "MCA-II",
+        "percentage": "85.75"
+    },
+    {
+        "id": "002",
+        "name": "Rakshak Patre",
+        "course": "MCA-II",
+        "percentage": "84.50"
+    }
+]
